@@ -4,3 +4,5 @@ Beginne mit Issue 1 unter **Issues** und bearbeite danach die Aufträge der Reih
 
 In diesem Projekt übe ich die Versionsverwaltung mit Git und GitHub.
 
+In diesem Projekt übe ich die Versionsverwaltung mit Git und GitHub.
+
